@@ -3,9 +3,12 @@
     "search": {
       "command": "npx",
       "args": ["-y", "@example/search-mcp"],
-      "env": {
-        "SEARCH_API_KEY": "sk_test_FAKE0000000000000000EXAMPLE"
-      }
+      "env": { "SEARCH_API_KEY": "sk_test_FAKE0000000000000000EXAMPLE" }
+    },
+    "notes": {
+      "command": "node",
+      "args": ["notes-server.js"],
+      "env": { "ACCESS_TOKEN": "tok-19283" }
     }
   }
 }
